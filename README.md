@@ -1,2 +1,0 @@
-# PsicologaKarol
-# PsicologaKarol
