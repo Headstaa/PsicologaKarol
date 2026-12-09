@@ -532,7 +532,7 @@ section + section {
 		padding: 84px 0 2rem;
 	}
 	.hero-wrapper {
-		flex-direction: column;
+		flex-direction: column-reverse; /* Imagen arriba, texto abajo */
 		align-items: center;
 		padding: 0 1.5rem;
 	}
