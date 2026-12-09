@@ -69,48 +69,20 @@
             const header = document.querySelector('header');
             if (header) {
                 window.addEventListener('scroll', () => {
-                    if (window.scrollY > 100) {
-                        header.style.background = 'rgba(255, 255, 255, 0.98)';
-                        header.style.boxShadow = '0 2px 30px rgba(0, 0, 0, 0.1)';
+                    if (window.scrollY > 50) {
+                        header.classList.add('scrolled');
                     } else {
-                        header.style.background = 'rgba(255, 255, 255, 0.95)';
-                        header.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.05)';
+                        header.classList.remove('scrolled');
                     }
                 });
             }
-
-            // Tab functionality
-            window.showTab = function(tabName) {
-                const tabs = document.querySelectorAll('.tab-content');
-                const buttons = document.querySelectorAll('.tab-btn');
-                
-                tabs.forEach(tab => {
-                    tab.classList.remove('active');
-                });
-                
-                buttons.forEach(btn => {
-                    btn.classList.remove('active');
-                });
-                
-                const targetTab = document.getElementById(tabName);
-                if (targetTab) {
-                    targetTab.classList.add('active');
-                }
-                
-                // Find and activate the clicked button
-                buttons.forEach(btn => {
-                    if (btn.textContent.toLowerCase().includes(tabName.toLowerCase())) {
-                        btn.classList.add('active');
-                    }
-                });
-            };
 
             // Form submission handler
             const contactForm = document.querySelector('.contact-form form');
             if (contactForm) {
                 contactForm.addEventListener('submit', (e) => {
                     e.preventDefault();
-                    alert('Thank you for reaching out! We will get back to you soon.');
+                    alert('¡Gracias por tu mensaje! Me pondré en contacto pronto.');
                     e.target.reset();
                 });
             }
